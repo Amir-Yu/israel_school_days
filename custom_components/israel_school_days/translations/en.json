@@ -1,0 +1,112 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a child",
+        "description": "School vacations follow the official Ministry of Education calendar for the chosen school type.",
+        "data": {
+          "child_name": "Child's name",
+          "track": "School system",
+          "level": "School level",
+          "days_per_week": "School days per week",
+          "timetable_calendar": "Timetable calendar",
+          "observes_fasts": "School ends early on fast days (13:30)"
+        },
+        "data_description": {
+          "timetable_calendar": "An HA calendar with the child's weekly lessons as recurring events.",
+          "observes_fasts": "Per the MOE circular, only schools where teachers and students fast end at 13:30."
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This child is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "School settings",
+        "data": {
+          "track": "School system",
+          "level": "School level",
+          "days_per_week": "School days per week",
+          "timetable_calendar": "Timetable calendar",
+          "observes_fasts": "School ends early on fast days (13:30)"
+        }
+      }
+    }
+  },
+  "selector": {
+    "track": {
+      "options": {
+        "state": "State / state-religious (ממלכתי / ממ\"ד)",
+        "recognized": "Recognized non-official (מוכר שאינו רשמי)"
+      }
+    },
+    "level": {
+      "options": {
+        "kindergarten": "Kindergarten",
+        "elementary": "Elementary school",
+        "middle": "Middle school",
+        "high": "High school"
+      }
+    },
+    "days_per_week": {
+      "options": {
+        "5": "5 (Sunday–Thursday)",
+        "6": "6 (Sunday–Friday)"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "school_today": {
+        "name": "School today",
+        "state": {
+          "school": "School",
+          "short_day": "Short day",
+          "no_school": "No school",
+          "unknown": "Unknown"
+        },
+        "state_attributes": {
+          "reason": {
+            "name": "Reason",
+            "state": {
+              "weekend": "Weekend",
+              "summer": "Summer vacation",
+              "no_data": "No data"
+            }
+          }
+        }
+      },
+      "school_tomorrow": {
+        "name": "School tomorrow",
+        "state": {
+          "school": "School",
+          "short_day": "Short day",
+          "no_school": "No school",
+          "unknown": "Unknown"
+        },
+        "state_attributes": {
+          "reason": {
+            "name": "Reason",
+            "state": {
+              "weekend": "Weekend",
+              "summer": "Summer vacation",
+              "no_data": "No data"
+            }
+          }
+        }
+      },
+      "tomorrow_schedule": {
+        "name": "Tomorrow schedule",
+        "unit_of_measurement": "lessons"
+      }
+    },
+    "calendar": {
+      "school_vacations": {
+        "name": "School vacations"
+      }
+    }
+  }
+}

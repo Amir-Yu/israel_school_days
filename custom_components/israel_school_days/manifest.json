@@ -1,0 +1,15 @@
+{
+  "domain": "israel_school_days",
+  "name": "Israel School Days",
+  "after_dependencies": [
+    "calendar"
+  ],
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/Amir-Yu/israel_school_days",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Amir-Yu/israel_school_days/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

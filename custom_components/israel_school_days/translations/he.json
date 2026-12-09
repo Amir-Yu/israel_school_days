@@ -1,0 +1,112 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "הוספת ילד/ה",
+        "description": "החופשות נלקחות מלוח החופשות הרשמי של משרד החינוך לפי סוג בית הספר.",
+        "data": {
+          "child_name": "שם הילד/ה",
+          "track": "פיקוח",
+          "level": "שכבת גיל",
+          "days_per_week": "ימי לימוד בשבוע",
+          "timetable_calendar": "יומן מערכת שעות",
+          "observes_fasts": "סיום מוקדם בימי צום (13:30)"
+        },
+        "data_description": {
+          "timetable_calendar": "יומן ב-HA עם מערכת השעות השבועית כאירועים חוזרים.",
+          "observes_fasts": "לפי חוזר המנכ\"ל, רק בבתי ספר שבהם המורים והתלמידים צמים הלימודים מסתיימים ב-13:30."
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "הילד/ה כבר מוגדר/ת."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "הגדרות בית ספר",
+        "data": {
+          "track": "פיקוח",
+          "level": "שכבת גיל",
+          "days_per_week": "ימי לימוד בשבוע",
+          "timetable_calendar": "יומן מערכת שעות",
+          "observes_fasts": "סיום מוקדם בימי צום (13:30)"
+        }
+      }
+    }
+  },
+  "selector": {
+    "track": {
+      "options": {
+        "state": "ממלכתי / ממלכתי-דתי",
+        "recognized": "מוכר שאינו רשמי"
+      }
+    },
+    "level": {
+      "options": {
+        "kindergarten": "גן ילדים",
+        "elementary": "בית ספר יסודי",
+        "middle": "חטיבת ביניים",
+        "high": "חטיבה עליונה"
+      }
+    },
+    "days_per_week": {
+      "options": {
+        "5": "5 (ראשון–חמישי)",
+        "6": "6 (ראשון–שישי)"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "school_today": {
+        "name": "לימודים היום",
+        "state": {
+          "school": "יום לימודים",
+          "short_day": "יום קצר",
+          "no_school": "אין לימודים",
+          "unknown": "לא ידוע"
+        },
+        "state_attributes": {
+          "reason": {
+            "name": "סיבה",
+            "state": {
+              "weekend": "סוף שבוע",
+              "summer": "חופשת הקיץ",
+              "no_data": "אין נתונים"
+            }
+          }
+        }
+      },
+      "school_tomorrow": {
+        "name": "לימודים מחר",
+        "state": {
+          "school": "יום לימודים",
+          "short_day": "יום קצר",
+          "no_school": "אין לימודים",
+          "unknown": "לא ידוע"
+        },
+        "state_attributes": {
+          "reason": {
+            "name": "סיבה",
+            "state": {
+              "weekend": "סוף שבוע",
+              "summer": "חופשת הקיץ",
+              "no_data": "אין נתונים"
+            }
+          }
+        }
+      },
+      "tomorrow_schedule": {
+        "name": "מערכת שעות למחר",
+        "unit_of_measurement": "שיעורים"
+      }
+    },
+    "calendar": {
+      "school_vacations": {
+        "name": "חופשות בית ספר"
+      }
+    }
+  }
+}

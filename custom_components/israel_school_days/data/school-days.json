@@ -1,0 +1,5410 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-09T21:10:54Z",
+  "years": {
+    "5786": {
+      "state/kindergarten": {
+        "status": "official",
+        "source": {
+          "siduri": 344,
+          "url": "https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=344",
+          "retrieved_at": "2026-12-09T15:56:05Z"
+        },
+        "year_start": "2025-09-01",
+        "year_end": {
+          "5": "2026-06-30",
+          "6": "2026-06-30"
+        },
+        "closures": [
+          {
+            "start": "2025-09-22",
+            "end": "2025-09-24",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-01",
+            "end": "2025-10-02",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-03",
+            "end": "2025-10-05",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-06",
+            "end": "2025-10-14",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2025-12-16",
+            "end": "2025-12-22",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2026-03-03",
+            "end": "2026-03-04",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2026-03-24",
+            "end": "2026-04-08",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2026-04-22",
+            "end": "2026-04-22",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2026-05-05",
+            "end": "2026-05-05",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2026-05-21",
+            "end": "2026-05-22",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2025-10-15",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2025-11-20",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2026-02-02",
+            "name": "ט\"ו בשבט"
+          },
+          {
+            "date": "2026-03-02",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2026-04-09",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2026-05-15",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2025-09-25",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2025-12-30",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2026-03-02",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2026-07-02",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2026-07-23",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2026-04-21",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "state/elementary": {
+        "status": "official",
+        "source": {
+          "siduri": 344,
+          "url": "https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=344",
+          "retrieved_at": "2026-12-09T15:56:05Z"
+        },
+        "year_start": "2025-09-01",
+        "year_end": {
+          "5": "2026-06-30",
+          "6": "2026-06-30"
+        },
+        "closures": [
+          {
+            "start": "2025-09-22",
+            "end": "2025-09-24",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-01",
+            "end": "2025-10-02",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-03",
+            "end": "2025-10-05",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-06",
+            "end": "2025-10-14",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2025-12-16",
+            "end": "2025-12-22",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2026-03-03",
+            "end": "2026-03-04",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2026-03-24",
+            "end": "2026-04-08",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2026-04-22",
+            "end": "2026-04-22",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2026-05-05",
+            "end": "2026-05-05",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2026-05-21",
+            "end": "2026-05-22",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2025-10-15",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2025-11-20",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2026-02-02",
+            "name": "ט\"ו בשבט"
+          },
+          {
+            "date": "2026-03-02",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2026-04-09",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2026-05-15",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2025-09-25",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2025-12-30",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2026-03-02",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2026-07-02",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2026-07-23",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2026-04-21",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "state/middle": {
+        "status": "official",
+        "source": {
+          "siduri": 344,
+          "url": "https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=344",
+          "retrieved_at": "2026-12-09T15:56:05Z"
+        },
+        "year_start": "2025-09-01",
+        "year_end": {
+          "6": "2026-06-19",
+          "5": "2026-06-18"
+        },
+        "closures": [
+          {
+            "start": "2025-09-22",
+            "end": "2025-09-24",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-01",
+            "end": "2025-10-02",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-03",
+            "end": "2025-10-05",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-06",
+            "end": "2025-10-14",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2025-12-16",
+            "end": "2025-12-22",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2026-03-03",
+            "end": "2026-03-04",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2026-03-24",
+            "end": "2026-04-08",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2026-04-22",
+            "end": "2026-04-22",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2026-05-05",
+            "end": "2026-05-05",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2026-05-21",
+            "end": "2026-05-22",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2025-10-15",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2025-11-20",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2026-02-02",
+            "name": "ט\"ו בשבט"
+          },
+          {
+            "date": "2026-03-02",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2026-04-09",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2026-05-15",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2025-09-25",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2025-12-30",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2026-03-02",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2026-07-02",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2026-07-23",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2026-04-21",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "state/high": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787,
+          "key": "recognized/high"
+        },
+        "year_start": "2025-09-01",
+        "year_end": {
+          "5": "2026-06-20",
+          "6": "2026-06-20"
+        },
+        "closures": [
+          {
+            "start": "2025-09-22",
+            "end": "2025-09-24",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-01",
+            "end": "2025-10-02",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-03",
+            "end": "2025-10-05",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-06",
+            "end": "2025-10-15",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2025-12-16",
+            "end": "2025-12-22",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2026-03-03",
+            "end": "2026-03-04",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2026-03-24",
+            "end": "2026-04-08",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2026-04-22",
+            "end": "2026-04-22",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2026-05-05",
+            "end": "2026-05-05",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2026-05-21",
+            "end": "2026-05-22",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2025-11-20",
+            "name": "חג הסיגד"
+          },
+          {
+            "date": "2026-03-02",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2026-04-09",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2026-05-15",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2025-09-25",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2025-12-30",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2026-03-02",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2026-07-02",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2026-07-23",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/kindergarten": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2025-09-01",
+        "year_end": {
+          "5": "2026-06-30",
+          "6": "2026-06-30"
+        },
+        "closures": [
+          {
+            "start": "2025-09-22",
+            "end": "2025-09-24",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-01",
+            "end": "2025-10-02",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-06",
+            "end": "2025-10-15",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2025-12-16",
+            "end": "2025-12-22",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2026-03-02",
+            "end": "2026-03-04",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2026-03-24",
+            "end": "2026-04-09",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2026-04-22",
+            "end": "2026-04-22",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2026-05-05",
+            "end": "2026-05-05",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2026-05-21",
+            "end": "2026-05-23",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2025-11-20",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2026-05-15",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2025-09-25",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2025-12-30",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2026-03-02",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2026-07-02",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2026-07-23",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2026-04-21",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/elementary": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2025-09-01",
+        "year_end": {
+          "5": "2026-06-30",
+          "6": "2026-06-30"
+        },
+        "closures": [
+          {
+            "start": "2025-09-22",
+            "end": "2025-09-24",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-01",
+            "end": "2025-10-02",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-06",
+            "end": "2025-10-15",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2025-12-16",
+            "end": "2025-12-22",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2026-03-02",
+            "end": "2026-03-04",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2026-03-24",
+            "end": "2026-04-09",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2026-04-22",
+            "end": "2026-04-22",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2026-05-05",
+            "end": "2026-05-05",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2026-05-21",
+            "end": "2026-05-23",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2025-11-20",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2026-05-15",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2025-09-25",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2025-12-30",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2026-03-02",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2026-07-02",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2026-07-23",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2026-04-21",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/middle": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787,
+          "key": "state/middle"
+        },
+        "year_start": "2025-09-01",
+        "year_end": {
+          "5": "2026-06-20",
+          "6": "2026-06-20"
+        },
+        "closures": [
+          {
+            "start": "2025-09-22",
+            "end": "2025-09-24",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-01",
+            "end": "2025-10-02",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-03",
+            "end": "2025-10-05",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-06",
+            "end": "2025-10-14",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2025-12-16",
+            "end": "2025-12-22",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2026-03-03",
+            "end": "2026-03-04",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2026-03-24",
+            "end": "2026-04-08",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2026-04-22",
+            "end": "2026-04-22",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2026-05-21",
+            "end": "2026-05-22",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2025-10-15",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2025-11-20",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2026-03-02",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2026-04-09",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2026-05-05",
+            "name": "ל\"ג בעומר"
+          },
+          {
+            "date": "2026-05-15",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2025-09-25",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2025-12-30",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2026-03-02",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2026-07-02",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2026-07-23",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2026-04-21",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/high": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2025-09-01",
+        "year_end": {
+          "5": "2026-06-20",
+          "6": "2026-06-20"
+        },
+        "closures": [
+          {
+            "start": "2025-09-22",
+            "end": "2025-09-24",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-01",
+            "end": "2025-10-02",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-03",
+            "end": "2025-10-05",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2025-10-06",
+            "end": "2025-10-15",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2025-12-16",
+            "end": "2025-12-22",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2026-03-03",
+            "end": "2026-03-04",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2026-03-24",
+            "end": "2026-04-08",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2026-04-22",
+            "end": "2026-04-22",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2026-05-05",
+            "end": "2026-05-05",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2026-05-21",
+            "end": "2026-05-22",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2025-11-20",
+            "name": "חג הסיגד"
+          },
+          {
+            "date": "2026-03-02",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2026-04-09",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2026-05-15",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2025-09-25",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2025-12-30",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2026-03-02",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2026-07-02",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2026-07-23",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          }
+        ],
+        "validation": []
+      }
+    },
+    "5787": {
+      "state/kindergarten": {
+        "status": "official",
+        "source": {
+          "siduri": 362,
+          "url": "https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=362",
+          "retrieved_at": "2026-12-09T15:56:06Z"
+        },
+        "year_start": "2026-09-01",
+        "year_end": {
+          "5": "2027-06-30",
+          "6": "2027-06-30"
+        },
+        "closures": [
+          {
+            "start": "2026-09-11",
+            "end": "2026-09-13",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-20",
+            "end": "2026-09-21",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-22",
+            "end": "2026-09-24",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-25",
+            "end": "2026-10-03",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2026-12-06",
+            "end": "2026-12-12",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2027-01-23",
+            "end": "2027-01-23",
+            "name": "ט\"ו בשבט",
+            "anchor": null
+          },
+          {
+            "start": "2027-03-23",
+            "end": "2027-03-24",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2027-04-13",
+            "end": "2027-04-28",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2027-05-12",
+            "end": "2027-05-12",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2027-06-10",
+            "end": "2027-06-11",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2026-10-04",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2026-11-09",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2027-03-22",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2027-04-29",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2027-05-25",
+            "name": "ל\"ג בעומר"
+          },
+          {
+            "date": "2027-06-04",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2026-09-14",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2026-12-20",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2027-03-22",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2027-07-22",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2027-08-12",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2027-05-11",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": [
+          {
+            "row": "פורים (הערה)",
+            "problem": "gregorian 2026-03-22..2026-03-22 does not match hebrew 2027-03-22..2027-03-22"
+          },
+          {
+            "row": "פסח (הערה)",
+            "problem": "gregorian 2026-04-29..2026-04-29 does not match hebrew 2027-04-29..2027-04-29"
+          }
+        ]
+      },
+      "state/elementary": {
+        "status": "official",
+        "source": {
+          "siduri": 362,
+          "url": "https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=362",
+          "retrieved_at": "2026-12-09T15:56:06Z"
+        },
+        "year_start": "2026-09-01",
+        "year_end": {
+          "5": "2027-06-30",
+          "6": "2027-06-30"
+        },
+        "closures": [
+          {
+            "start": "2026-09-11",
+            "end": "2026-09-13",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-20",
+            "end": "2026-09-21",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-22",
+            "end": "2026-09-24",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-25",
+            "end": "2026-10-03",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2026-12-06",
+            "end": "2026-12-12",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2027-01-23",
+            "end": "2027-01-23",
+            "name": "ט\"ו בשבט",
+            "anchor": null
+          },
+          {
+            "start": "2027-03-23",
+            "end": "2027-03-24",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2027-04-13",
+            "end": "2027-04-28",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2027-05-12",
+            "end": "2027-05-12",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2027-06-10",
+            "end": "2027-06-11",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2026-10-04",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2026-11-09",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2027-03-22",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2027-04-29",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2027-05-25",
+            "name": "ל\"ג בעומר"
+          },
+          {
+            "date": "2027-06-04",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2026-09-14",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2026-12-20",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2027-03-22",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2027-07-22",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2027-08-12",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2027-05-11",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": [
+          {
+            "row": "פורים (הערה)",
+            "problem": "gregorian 2026-03-22..2026-03-22 does not match hebrew 2027-03-22..2027-03-22"
+          },
+          {
+            "row": "פסח (הערה)",
+            "problem": "gregorian 2026-04-29..2026-04-29 does not match hebrew 2027-04-29..2027-04-29"
+          }
+        ]
+      },
+      "state/middle": {
+        "status": "official",
+        "source": {
+          "siduri": 362,
+          "url": "https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=362",
+          "retrieved_at": "2026-12-09T15:56:06Z"
+        },
+        "year_start": "2026-09-01",
+        "year_end": {
+          "5": "2027-06-20",
+          "6": "2027-06-20"
+        },
+        "closures": [
+          {
+            "start": "2026-09-11",
+            "end": "2026-09-13",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-20",
+            "end": "2026-09-21",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-22",
+            "end": "2026-09-24",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-25",
+            "end": "2026-10-03",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2026-12-06",
+            "end": "2026-12-12",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2027-01-23",
+            "end": "2027-01-23",
+            "name": "ט\"ו בשבט",
+            "anchor": null
+          },
+          {
+            "start": "2027-03-23",
+            "end": "2027-03-24",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2027-04-13",
+            "end": "2027-04-28",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2027-05-12",
+            "end": "2027-05-12",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2027-06-10",
+            "end": "2027-06-11",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2026-10-04",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2026-11-09",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2027-03-22",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2027-04-29",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2027-05-25",
+            "name": "ל\"ג בעומר"
+          },
+          {
+            "date": "2027-06-04",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2026-09-14",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2026-12-20",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2027-03-22",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2027-07-22",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2027-08-12",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2027-05-11",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": [
+          {
+            "row": "פורים (הערה)",
+            "problem": "gregorian 2026-03-22..2026-03-22 does not match hebrew 2027-03-22..2027-03-22"
+          },
+          {
+            "row": "פסח (הערה)",
+            "problem": "gregorian 2026-04-29..2026-04-29 does not match hebrew 2027-04-29..2027-04-29"
+          }
+        ]
+      },
+      "state/high": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787,
+          "key": "recognized/high"
+        },
+        "year_start": "2026-09-01",
+        "year_end": {
+          "5": "2027-06-20",
+          "6": "2027-06-20"
+        },
+        "closures": [
+          {
+            "start": "2026-09-11",
+            "end": "2026-09-13",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-20",
+            "end": "2026-09-21",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-22",
+            "end": "2026-09-24",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-25",
+            "end": "2026-10-04",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2026-12-06",
+            "end": "2026-12-12",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2027-03-23",
+            "end": "2027-03-24",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2027-04-13",
+            "end": "2027-04-28",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2027-05-12",
+            "end": "2027-05-12",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2027-05-25",
+            "end": "2027-05-25",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2027-06-10",
+            "end": "2027-06-11",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2026-11-09",
+            "name": "חג הסיגד"
+          },
+          {
+            "date": "2027-03-22",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2027-04-29",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2027-06-04",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2026-09-14",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2026-12-20",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2027-03-22",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2027-07-22",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2027-08-12",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/kindergarten": {
+        "status": "official",
+        "source": {
+          "siduri": 364,
+          "url": "https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=364",
+          "retrieved_at": "2026-12-09T15:56:07Z"
+        },
+        "year_start": "2026-09-01",
+        "year_end": {
+          "5": "2027-06-30",
+          "6": "2027-06-30"
+        },
+        "closures": [
+          {
+            "start": "2026-09-11",
+            "end": "2026-09-13",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-20",
+            "end": "2026-09-21",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-25",
+            "end": "2026-10-04",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2026-12-06",
+            "end": "2026-12-12",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2027-01-23",
+            "end": "2027-01-23",
+            "name": "ט\"ו בשבט",
+            "anchor": null
+          },
+          {
+            "start": "2027-03-22",
+            "end": "2027-03-24",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2027-04-13",
+            "end": "2027-04-29",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2027-05-12",
+            "end": "2027-05-12",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2027-05-25",
+            "end": "2027-05-25",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2027-06-10",
+            "end": "2027-06-12",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2026-11-09",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2027-06-04",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2026-09-14",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2026-12-20",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2027-03-22",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2027-07-22",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2027-08-12",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2027-05-11",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": [
+          {
+            "row": "יום הכיפורים",
+            "problem": "gregorian 2026-09-21..2026-09-20 does not match hebrew 2026-09-20..2026-09-21"
+          }
+        ]
+      },
+      "recognized/elementary": {
+        "status": "official",
+        "source": {
+          "siduri": 364,
+          "url": "https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=364",
+          "retrieved_at": "2026-12-09T15:56:07Z"
+        },
+        "year_start": "2026-09-01",
+        "year_end": {
+          "5": "2027-06-30",
+          "6": "2027-06-30"
+        },
+        "closures": [
+          {
+            "start": "2026-09-11",
+            "end": "2026-09-13",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-20",
+            "end": "2026-09-21",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-25",
+            "end": "2026-10-04",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2026-12-06",
+            "end": "2026-12-12",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2027-01-23",
+            "end": "2027-01-23",
+            "name": "ט\"ו בשבט",
+            "anchor": null
+          },
+          {
+            "start": "2027-03-22",
+            "end": "2027-03-24",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2027-04-13",
+            "end": "2027-04-29",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2027-05-12",
+            "end": "2027-05-12",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2027-05-25",
+            "end": "2027-05-25",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2027-06-10",
+            "end": "2027-06-12",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2026-11-09",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2027-06-04",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2026-09-14",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2026-12-20",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2027-03-22",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2027-07-22",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2027-08-12",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2027-05-11",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": [
+          {
+            "row": "יום הכיפורים",
+            "problem": "gregorian 2026-09-21..2026-09-20 does not match hebrew 2026-09-20..2026-09-21"
+          }
+        ]
+      },
+      "recognized/middle": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787,
+          "key": "state/middle"
+        },
+        "year_start": "2026-09-01",
+        "year_end": {
+          "5": "2027-06-20",
+          "6": "2027-06-20"
+        },
+        "closures": [
+          {
+            "start": "2026-09-11",
+            "end": "2026-09-13",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-20",
+            "end": "2026-09-21",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-22",
+            "end": "2026-09-24",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-25",
+            "end": "2026-10-03",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2026-12-06",
+            "end": "2026-12-12",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2027-03-23",
+            "end": "2027-03-24",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2027-04-13",
+            "end": "2027-04-28",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2027-05-12",
+            "end": "2027-05-12",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2027-06-10",
+            "end": "2027-06-11",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2026-10-04",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2026-11-09",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2027-03-22",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2027-04-29",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2027-05-25",
+            "name": "ל\"ג בעומר"
+          },
+          {
+            "date": "2027-06-04",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2026-09-14",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2026-12-20",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2027-03-22",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2027-07-22",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2027-08-12",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2027-05-11",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/high": {
+        "status": "official",
+        "source": {
+          "siduri": 363,
+          "url": "https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=363",
+          "retrieved_at": "2026-12-09T15:56:06Z"
+        },
+        "year_start": "2026-09-01",
+        "year_end": {
+          "5": "2027-06-20",
+          "6": "2027-06-20"
+        },
+        "closures": [
+          {
+            "start": "2026-09-11",
+            "end": "2026-09-13",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-20",
+            "end": "2026-09-21",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-22",
+            "end": "2026-09-24",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2026-09-25",
+            "end": "2026-10-04",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2026-12-06",
+            "end": "2026-12-12",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2027-01-23",
+            "end": "2027-01-23",
+            "name": "ט\"ו בשבט",
+            "anchor": null
+          },
+          {
+            "start": "2027-03-23",
+            "end": "2027-03-24",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2027-04-13",
+            "end": "2027-04-28",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2027-05-12",
+            "end": "2027-05-12",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2027-05-25",
+            "end": "2027-05-25",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2027-06-10",
+            "end": "2027-06-11",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2026-11-09",
+            "name": "חג הסיגד"
+          },
+          {
+            "date": "2027-03-22",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2027-04-29",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2027-06-04",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2026-09-14",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2026-12-20",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2027-03-22",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2027-07-22",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2027-08-12",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          }
+        ],
+        "validation": [
+          {
+            "row": "יום הכיפורים",
+            "problem": "gregorian 2026-09-21..2026-09-20 does not match hebrew 2026-09-20..2026-09-21"
+          }
+        ]
+      }
+    },
+    "5788": {
+      "state/kindergarten": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2027-09-01",
+        "year_end": {
+          "5": "2028-06-30",
+          "6": "2028-06-30"
+        },
+        "closures": [
+          {
+            "start": "2027-10-01",
+            "end": "2027-10-03",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-10",
+            "end": "2027-10-11",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-12",
+            "end": "2027-10-14",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-15",
+            "end": "2027-10-23",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2027-12-26",
+            "end": "2028-01-01",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2028-03-12",
+            "end": "2028-03-13",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2028-04-02",
+            "end": "2028-04-17",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2028-05-02",
+            "end": "2028-05-02",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2028-05-30",
+            "end": "2028-05-31",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2027-10-24",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2027-11-29",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2028-03-09",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2028-04-18",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2028-05-14",
+            "name": "ל\"ג בעומר"
+          },
+          {
+            "date": "2028-05-24",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2027-10-04",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2028-01-09",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2028-03-09",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2028-07-11",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2028-08-01",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2028-05-01",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "state/elementary": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2027-09-01",
+        "year_end": {
+          "5": "2028-06-30",
+          "6": "2028-06-30"
+        },
+        "closures": [
+          {
+            "start": "2027-10-01",
+            "end": "2027-10-03",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-10",
+            "end": "2027-10-11",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-12",
+            "end": "2027-10-14",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-15",
+            "end": "2027-10-23",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2027-12-26",
+            "end": "2028-01-01",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2028-03-12",
+            "end": "2028-03-13",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2028-04-02",
+            "end": "2028-04-17",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2028-05-02",
+            "end": "2028-05-02",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2028-05-30",
+            "end": "2028-05-31",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2027-10-24",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2027-11-29",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2028-03-09",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2028-04-18",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2028-05-14",
+            "name": "ל\"ג בעומר"
+          },
+          {
+            "date": "2028-05-24",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2027-10-04",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2028-01-09",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2028-03-09",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2028-07-11",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2028-08-01",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2028-05-01",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "state/middle": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2027-09-01",
+        "year_end": {
+          "5": "2028-06-20",
+          "6": "2028-06-20"
+        },
+        "closures": [
+          {
+            "start": "2027-10-01",
+            "end": "2027-10-03",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-10",
+            "end": "2027-10-11",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-12",
+            "end": "2027-10-14",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-15",
+            "end": "2027-10-23",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2027-12-26",
+            "end": "2028-01-01",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2028-03-12",
+            "end": "2028-03-13",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2028-04-02",
+            "end": "2028-04-17",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2028-05-02",
+            "end": "2028-05-02",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2028-05-30",
+            "end": "2028-05-31",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2027-10-24",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2027-11-29",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2028-03-09",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2028-04-18",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2028-05-14",
+            "name": "ל\"ג בעומר"
+          },
+          {
+            "date": "2028-05-24",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2027-10-04",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2028-01-09",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2028-03-09",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2028-07-11",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2028-08-01",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2028-05-01",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "state/high": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787,
+          "key": "recognized/high"
+        },
+        "year_start": "2027-09-01",
+        "year_end": {
+          "5": "2028-06-20",
+          "6": "2028-06-20"
+        },
+        "closures": [
+          {
+            "start": "2027-10-01",
+            "end": "2027-10-03",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-10",
+            "end": "2027-10-11",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-12",
+            "end": "2027-10-14",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-15",
+            "end": "2027-10-24",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2027-12-26",
+            "end": "2028-01-01",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2028-03-12",
+            "end": "2028-03-13",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2028-04-02",
+            "end": "2028-04-17",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2028-05-02",
+            "end": "2028-05-02",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2028-05-14",
+            "end": "2028-05-14",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2028-05-30",
+            "end": "2028-05-31",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2027-11-29",
+            "name": "חג הסיגד"
+          },
+          {
+            "date": "2028-03-09",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2028-04-18",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2028-05-24",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2027-10-04",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2028-01-09",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2028-03-09",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2028-07-11",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2028-08-01",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/kindergarten": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2027-09-01",
+        "year_end": {
+          "5": "2028-06-30",
+          "6": "2028-06-30"
+        },
+        "closures": [
+          {
+            "start": "2027-10-01",
+            "end": "2027-10-03",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-10",
+            "end": "2027-10-11",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-15",
+            "end": "2027-10-24",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2027-12-26",
+            "end": "2028-01-01",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2028-03-11",
+            "end": "2028-03-13",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2028-04-02",
+            "end": "2028-04-18",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2028-05-02",
+            "end": "2028-05-02",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2028-05-14",
+            "end": "2028-05-14",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2028-05-30",
+            "end": "2028-06-01",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2027-11-29",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2028-05-24",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2027-10-04",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2028-01-09",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2028-03-09",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2028-07-11",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2028-08-01",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2028-05-01",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/elementary": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2027-09-01",
+        "year_end": {
+          "5": "2028-06-30",
+          "6": "2028-06-30"
+        },
+        "closures": [
+          {
+            "start": "2027-10-01",
+            "end": "2027-10-03",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-10",
+            "end": "2027-10-11",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-15",
+            "end": "2027-10-24",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2027-12-26",
+            "end": "2028-01-01",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2028-03-11",
+            "end": "2028-03-13",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2028-04-02",
+            "end": "2028-04-18",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2028-05-02",
+            "end": "2028-05-02",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2028-05-14",
+            "end": "2028-05-14",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2028-05-30",
+            "end": "2028-06-01",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2027-11-29",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2028-05-24",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2027-10-04",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2028-01-09",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2028-03-09",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2028-07-11",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2028-08-01",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2028-05-01",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/middle": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787,
+          "key": "state/middle"
+        },
+        "year_start": "2027-09-01",
+        "year_end": {
+          "5": "2028-06-20",
+          "6": "2028-06-20"
+        },
+        "closures": [
+          {
+            "start": "2027-10-01",
+            "end": "2027-10-03",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-10",
+            "end": "2027-10-11",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-12",
+            "end": "2027-10-14",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-15",
+            "end": "2027-10-23",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2027-12-26",
+            "end": "2028-01-01",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2028-03-12",
+            "end": "2028-03-13",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2028-04-02",
+            "end": "2028-04-17",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2028-05-02",
+            "end": "2028-05-02",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2028-05-30",
+            "end": "2028-05-31",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2027-10-24",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2027-11-29",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2028-03-09",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2028-04-18",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2028-05-14",
+            "name": "ל\"ג בעומר"
+          },
+          {
+            "date": "2028-05-24",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2027-10-04",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2028-01-09",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2028-03-09",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2028-07-11",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2028-08-01",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2028-05-01",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/high": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2027-09-01",
+        "year_end": {
+          "5": "2028-06-20",
+          "6": "2028-06-20"
+        },
+        "closures": [
+          {
+            "start": "2027-10-01",
+            "end": "2027-10-03",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-10",
+            "end": "2027-10-11",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-12",
+            "end": "2027-10-14",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2027-10-15",
+            "end": "2027-10-24",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2027-12-26",
+            "end": "2028-01-01",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2028-03-12",
+            "end": "2028-03-13",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2028-04-02",
+            "end": "2028-04-17",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2028-05-02",
+            "end": "2028-05-02",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2028-05-14",
+            "end": "2028-05-14",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2028-05-30",
+            "end": "2028-05-31",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2027-11-29",
+            "name": "חג הסיגד"
+          },
+          {
+            "date": "2028-03-09",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2028-04-18",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2028-05-24",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2027-10-04",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2028-01-09",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2028-03-09",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2028-07-11",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2028-08-01",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          }
+        ],
+        "validation": []
+      }
+    },
+    "5789": {
+      "state/kindergarten": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2028-09-01",
+        "year_end": {
+          "5": "2029-06-30",
+          "6": "2029-06-30"
+        },
+        "closures": [
+          {
+            "start": "2028-09-20",
+            "end": "2028-09-22",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2028-09-29",
+            "end": "2028-09-30",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2028-10-01",
+            "end": "2028-10-03",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2028-10-04",
+            "end": "2028-10-12",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2028-12-14",
+            "end": "2028-12-20",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2029-03-01",
+            "end": "2029-03-02",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2029-03-22",
+            "end": "2029-04-06",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2029-04-19",
+            "end": "2029-04-19",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2029-05-19",
+            "end": "2029-05-20",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2028-10-13",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2028-11-18",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2029-02-28",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2029-04-07",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2029-05-03",
+            "name": "ל\"ג בעומר"
+          },
+          {
+            "date": "2029-05-13",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2028-09-24",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2028-12-28",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2029-02-28",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2029-07-01",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2029-07-22",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2029-04-18",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "state/elementary": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2028-09-01",
+        "year_end": {
+          "5": "2029-06-30",
+          "6": "2029-06-30"
+        },
+        "closures": [
+          {
+            "start": "2028-09-20",
+            "end": "2028-09-22",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2028-09-29",
+            "end": "2028-09-30",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2028-10-01",
+            "end": "2028-10-03",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2028-10-04",
+            "end": "2028-10-12",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2028-12-14",
+            "end": "2028-12-20",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2029-03-01",
+            "end": "2029-03-02",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2029-03-22",
+            "end": "2029-04-06",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2029-04-19",
+            "end": "2029-04-19",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2029-05-19",
+            "end": "2029-05-20",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2028-10-13",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2028-11-18",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2029-02-28",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2029-04-07",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2029-05-03",
+            "name": "ל\"ג בעומר"
+          },
+          {
+            "date": "2029-05-13",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2028-09-24",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2028-12-28",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2029-02-28",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2029-07-01",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2029-07-22",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2029-04-18",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "state/middle": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2028-09-01",
+        "year_end": {
+          "5": "2029-06-20",
+          "6": "2029-06-20"
+        },
+        "closures": [
+          {
+            "start": "2028-09-20",
+            "end": "2028-09-22",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2028-09-29",
+            "end": "2028-09-30",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2028-10-01",
+            "end": "2028-10-03",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2028-10-04",
+            "end": "2028-10-12",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2028-12-14",
+            "end": "2028-12-20",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2029-03-01",
+            "end": "2029-03-02",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2029-03-22",
+            "end": "2029-04-06",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2029-04-19",
+            "end": "2029-04-19",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2029-05-19",
+            "end": "2029-05-20",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2028-10-13",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2028-11-18",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2029-02-28",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2029-04-07",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2029-05-03",
+            "name": "ל\"ג בעומר"
+          },
+          {
+            "date": "2029-05-13",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2028-09-24",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2028-12-28",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2029-02-28",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2029-07-01",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2029-07-22",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2029-04-18",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "state/high": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787,
+          "key": "recognized/high"
+        },
+        "year_start": "2028-09-01",
+        "year_end": {
+          "5": "2029-06-20",
+          "6": "2029-06-20"
+        },
+        "closures": [
+          {
+            "start": "2028-09-20",
+            "end": "2028-09-22",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2028-09-29",
+            "end": "2028-09-30",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2028-10-01",
+            "end": "2028-10-03",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2028-10-04",
+            "end": "2028-10-13",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2028-12-14",
+            "end": "2028-12-20",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2029-03-01",
+            "end": "2029-03-02",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2029-03-22",
+            "end": "2029-04-06",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2029-04-19",
+            "end": "2029-04-19",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2029-05-03",
+            "end": "2029-05-03",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2029-05-19",
+            "end": "2029-05-20",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2028-11-18",
+            "name": "חג הסיגד"
+          },
+          {
+            "date": "2029-02-28",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2029-04-07",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2029-05-13",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2028-09-24",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2028-12-28",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2029-02-28",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2029-07-01",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2029-07-22",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/kindergarten": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2028-09-01",
+        "year_end": {
+          "5": "2029-06-30",
+          "6": "2029-06-30"
+        },
+        "closures": [
+          {
+            "start": "2028-09-20",
+            "end": "2028-09-22",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2028-09-29",
+            "end": "2028-09-30",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2028-10-04",
+            "end": "2028-10-13",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2028-12-14",
+            "end": "2028-12-20",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2029-02-28",
+            "end": "2029-03-02",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2029-03-22",
+            "end": "2029-04-07",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2029-04-19",
+            "end": "2029-04-19",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2029-05-03",
+            "end": "2029-05-03",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2029-05-19",
+            "end": "2029-05-21",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2028-11-18",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2029-05-13",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2028-09-24",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2028-12-28",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2029-02-28",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2029-07-01",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2029-07-22",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2029-04-18",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/elementary": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2028-09-01",
+        "year_end": {
+          "5": "2029-06-30",
+          "6": "2029-06-30"
+        },
+        "closures": [
+          {
+            "start": "2028-09-20",
+            "end": "2028-09-22",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2028-09-29",
+            "end": "2028-09-30",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2028-10-04",
+            "end": "2028-10-13",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2028-12-14",
+            "end": "2028-12-20",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2029-02-28",
+            "end": "2029-03-02",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2029-03-22",
+            "end": "2029-04-07",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2029-04-19",
+            "end": "2029-04-19",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2029-05-03",
+            "end": "2029-05-03",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2029-05-19",
+            "end": "2029-05-21",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2028-11-18",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2029-05-13",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2028-09-24",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2028-12-28",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2029-02-28",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2029-07-01",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2029-07-22",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2029-04-18",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/middle": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787,
+          "key": "state/middle"
+        },
+        "year_start": "2028-09-01",
+        "year_end": {
+          "5": "2029-06-20",
+          "6": "2029-06-20"
+        },
+        "closures": [
+          {
+            "start": "2028-09-20",
+            "end": "2028-09-22",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2028-09-29",
+            "end": "2028-09-30",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2028-10-01",
+            "end": "2028-10-03",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2028-10-04",
+            "end": "2028-10-12",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2028-12-14",
+            "end": "2028-12-20",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2029-03-01",
+            "end": "2029-03-02",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2029-03-22",
+            "end": "2029-04-06",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2029-04-19",
+            "end": "2029-04-19",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2029-05-19",
+            "end": "2029-05-20",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2028-10-13",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2028-11-18",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2029-02-28",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2029-04-07",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2029-05-03",
+            "name": "ל\"ג בעומר"
+          },
+          {
+            "date": "2029-05-13",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2028-09-24",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2028-12-28",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2029-02-28",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2029-07-01",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2029-07-22",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2029-04-18",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/high": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2028-09-01",
+        "year_end": {
+          "5": "2029-06-20",
+          "6": "2029-06-20"
+        },
+        "closures": [
+          {
+            "start": "2028-09-20",
+            "end": "2028-09-22",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2028-09-29",
+            "end": "2028-09-30",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2028-10-01",
+            "end": "2028-10-03",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2028-10-04",
+            "end": "2028-10-13",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2028-12-14",
+            "end": "2028-12-20",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2029-03-01",
+            "end": "2029-03-02",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2029-03-22",
+            "end": "2029-04-06",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2029-04-19",
+            "end": "2029-04-19",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2029-05-03",
+            "end": "2029-05-03",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2029-05-19",
+            "end": "2029-05-20",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2028-11-18",
+            "name": "חג הסיגד"
+          },
+          {
+            "date": "2029-02-28",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2029-04-07",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2029-05-13",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2028-09-24",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2028-12-28",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2029-02-28",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2029-07-01",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2029-07-22",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          }
+        ],
+        "validation": []
+      }
+    },
+    "5790": {
+      "state/kindergarten": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2029-09-01",
+        "year_end": {
+          "5": "2030-06-30",
+          "6": "2030-06-30"
+        },
+        "closures": [
+          {
+            "start": "2029-09-09",
+            "end": "2029-09-11",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-18",
+            "end": "2029-09-19",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-20",
+            "end": "2029-09-22",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-23",
+            "end": "2029-10-01",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2029-12-03",
+            "end": "2029-12-08",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2030-03-19",
+            "end": "2030-03-20",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2030-04-09",
+            "end": "2030-04-24",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2030-05-08",
+            "end": "2030-05-08",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2030-06-06",
+            "end": "2030-06-07",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2029-10-02",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2029-11-07",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2030-03-18",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2030-04-25",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2030-05-21",
+            "name": "ל\"ג בעומר"
+          },
+          {
+            "date": "2030-05-31",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2029-09-12",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2029-12-16",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2030-03-18",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2030-07-18",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2030-08-08",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2030-05-07",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "state/elementary": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2029-09-01",
+        "year_end": {
+          "5": "2030-06-30",
+          "6": "2030-06-30"
+        },
+        "closures": [
+          {
+            "start": "2029-09-09",
+            "end": "2029-09-11",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-18",
+            "end": "2029-09-19",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-20",
+            "end": "2029-09-22",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-23",
+            "end": "2029-10-01",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2029-12-03",
+            "end": "2029-12-08",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2030-03-19",
+            "end": "2030-03-20",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2030-04-09",
+            "end": "2030-04-24",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2030-05-08",
+            "end": "2030-05-08",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2030-06-06",
+            "end": "2030-06-07",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2029-10-02",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2029-11-07",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2030-03-18",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2030-04-25",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2030-05-21",
+            "name": "ל\"ג בעומר"
+          },
+          {
+            "date": "2030-05-31",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2029-09-12",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2029-12-16",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2030-03-18",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2030-07-18",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2030-08-08",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2030-05-07",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "state/middle": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2029-09-01",
+        "year_end": {
+          "5": "2030-06-20",
+          "6": "2030-06-20"
+        },
+        "closures": [
+          {
+            "start": "2029-09-09",
+            "end": "2029-09-11",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-18",
+            "end": "2029-09-19",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-20",
+            "end": "2029-09-22",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-23",
+            "end": "2029-10-01",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2029-12-03",
+            "end": "2029-12-08",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2030-03-19",
+            "end": "2030-03-20",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2030-04-09",
+            "end": "2030-04-24",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2030-05-08",
+            "end": "2030-05-08",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2030-06-06",
+            "end": "2030-06-07",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2029-10-02",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2029-11-07",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2030-03-18",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2030-04-25",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2030-05-21",
+            "name": "ל\"ג בעומר"
+          },
+          {
+            "date": "2030-05-31",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2029-09-12",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2029-12-16",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2030-03-18",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2030-07-18",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2030-08-08",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2030-05-07",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "state/high": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787,
+          "key": "recognized/high"
+        },
+        "year_start": "2029-09-01",
+        "year_end": {
+          "5": "2030-06-20",
+          "6": "2030-06-20"
+        },
+        "closures": [
+          {
+            "start": "2029-09-09",
+            "end": "2029-09-11",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-18",
+            "end": "2029-09-19",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-20",
+            "end": "2029-09-22",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-23",
+            "end": "2029-10-02",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2029-12-03",
+            "end": "2029-12-08",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2030-03-19",
+            "end": "2030-03-20",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2030-04-09",
+            "end": "2030-04-24",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2030-05-08",
+            "end": "2030-05-08",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2030-05-21",
+            "end": "2030-05-21",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2030-06-06",
+            "end": "2030-06-07",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2029-11-07",
+            "name": "חג הסיגד"
+          },
+          {
+            "date": "2030-03-18",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2030-04-25",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2030-05-31",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2029-09-12",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2029-12-16",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2030-03-18",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2030-07-18",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2030-08-08",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/kindergarten": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2029-09-01",
+        "year_end": {
+          "5": "2030-06-30",
+          "6": "2030-06-30"
+        },
+        "closures": [
+          {
+            "start": "2029-09-09",
+            "end": "2029-09-11",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-18",
+            "end": "2029-09-19",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-23",
+            "end": "2029-10-02",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2029-12-03",
+            "end": "2029-12-08",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2030-03-18",
+            "end": "2030-03-20",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2030-04-09",
+            "end": "2030-04-25",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2030-05-08",
+            "end": "2030-05-08",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2030-05-21",
+            "end": "2030-05-21",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2030-06-06",
+            "end": "2030-06-08",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2029-11-07",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2030-05-31",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2029-09-12",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2029-12-16",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2030-03-18",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2030-07-18",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2030-08-08",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2030-05-07",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/elementary": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2029-09-01",
+        "year_end": {
+          "5": "2030-06-30",
+          "6": "2030-06-30"
+        },
+        "closures": [
+          {
+            "start": "2029-09-09",
+            "end": "2029-09-11",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-18",
+            "end": "2029-09-19",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-23",
+            "end": "2029-10-02",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2029-12-03",
+            "end": "2029-12-08",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2030-03-18",
+            "end": "2030-03-20",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2030-04-09",
+            "end": "2030-04-25",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2030-05-08",
+            "end": "2030-05-08",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2030-05-21",
+            "end": "2030-05-21",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2030-06-06",
+            "end": "2030-06-08",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2029-11-07",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2030-05-31",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2029-09-12",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2029-12-16",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2030-03-18",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2030-07-18",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2030-08-08",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2030-05-07",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/middle": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787,
+          "key": "state/middle"
+        },
+        "year_start": "2029-09-01",
+        "year_end": {
+          "5": "2030-06-20",
+          "6": "2030-06-20"
+        },
+        "closures": [
+          {
+            "start": "2029-09-09",
+            "end": "2029-09-11",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-18",
+            "end": "2029-09-19",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-20",
+            "end": "2029-09-22",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-23",
+            "end": "2029-10-01",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2029-12-03",
+            "end": "2029-12-08",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2030-03-19",
+            "end": "2030-03-20",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2030-04-09",
+            "end": "2030-04-24",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2030-05-08",
+            "end": "2030-05-08",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2030-06-06",
+            "end": "2030-06-07",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2029-10-02",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2029-11-07",
+            "name": "חג הסיגד*"
+          },
+          {
+            "date": "2030-03-18",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2030-04-25",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2030-05-21",
+            "name": "ל\"ג בעומר"
+          },
+          {
+            "date": "2030-05-31",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2029-09-12",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2029-12-16",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2030-03-18",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2030-07-18",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2030-08-08",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          },
+          {
+            "date": "2030-05-07",
+            "ends_at": "12:00",
+            "reason": "יום הזיכרון לחללי צה\"ל",
+            "condition": null,
+            "anchor": "YOM_HAZIKARON"
+          }
+        ],
+        "validation": []
+      },
+      "recognized/high": {
+        "status": "predicted",
+        "source": {
+          "predicted_from": 5787
+        },
+        "year_start": "2029-09-01",
+        "year_end": {
+          "5": "2030-06-20",
+          "6": "2030-06-20"
+        },
+        "closures": [
+          {
+            "start": "2029-09-09",
+            "end": "2029-09-11",
+            "name": "ראש השנה",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-18",
+            "end": "2029-09-19",
+            "name": "יום הכיפורים",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-20",
+            "end": "2029-09-22",
+            "name": "ימי חופשה בין יום הכיפורים לסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2029-09-23",
+            "end": "2029-10-02",
+            "name": "חג הסוכות",
+            "anchor": null
+          },
+          {
+            "start": "2029-12-03",
+            "end": "2029-12-08",
+            "name": "חנוכה",
+            "anchor": null
+          },
+          {
+            "start": "2030-03-19",
+            "end": "2030-03-20",
+            "name": "פורים",
+            "anchor": null
+          },
+          {
+            "start": "2030-04-09",
+            "end": "2030-04-24",
+            "name": "פסח",
+            "anchor": null
+          },
+          {
+            "start": "2030-05-08",
+            "end": "2030-05-08",
+            "name": "יום העצמאות",
+            "anchor": "YOM_HAATZMAUT"
+          },
+          {
+            "start": "2030-05-21",
+            "end": "2030-05-21",
+            "name": "ל\"ג בעומר",
+            "anchor": null
+          },
+          {
+            "start": "2030-06-06",
+            "end": "2030-06-07",
+            "name": "חג השבועות",
+            "anchor": null
+          }
+        ],
+        "school_days": [
+          {
+            "date": "2029-11-07",
+            "name": "חג הסיגד"
+          },
+          {
+            "date": "2030-03-18",
+            "name": "תענית אסתר"
+          },
+          {
+            "date": "2030-04-25",
+            "name": "אסרו חג"
+          },
+          {
+            "date": "2030-05-31",
+            "name": "יום ירושלים"
+          }
+        ],
+        "short_days": [
+          {
+            "date": "2029-09-12",
+            "ends_at": "13:30",
+            "reason": "צום גדליה",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_GEDALYAH"
+          },
+          {
+            "date": "2029-12-16",
+            "ends_at": "13:30",
+            "reason": "עשרה בטבת",
+            "condition": "fasting_schools",
+            "anchor": "TENTH_OF_TEVES"
+          },
+          {
+            "date": "2030-03-18",
+            "ends_at": "13:30",
+            "reason": "תענית אסתר",
+            "condition": "fasting_schools",
+            "anchor": "FAST_OF_ESTHER"
+          },
+          {
+            "date": "2030-07-18",
+            "ends_at": "13:30",
+            "reason": "שבעה עשר בתמוז",
+            "condition": "fasting_schools",
+            "anchor": "SEVENTEEN_OF_TAMMUZ"
+          },
+          {
+            "date": "2030-08-08",
+            "ends_at": "13:30",
+            "reason": "תשעה באב",
+            "condition": "fasting_schools",
+            "anchor": "TISHA_BEAV"
+          }
+        ],
+        "validation": []
+      }
+    }
+  }
+}
