@@ -14,7 +14,15 @@ Vacations come from the official Ministry of Education circulars, published as o
 
 ## Install
 
-HACS → ⋮ → *Custom repositories* → `https://github.com/Amir-Yu/israel_school_days` (type *Integration*) → install → restart HA.
+[![Open your Home Assistant instance and open this repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Amir-Yu&repository=israel_school_days&category=integration)
+
+Click the button (it asks for your HA address the first time), then *Download* in HACS and restart HA. HACS must already be installed.
+
+Manually: HACS → ⋮ → *Custom repositories* → `https://github.com/Amir-Yu/israel_school_days` (type *Integration*) → install → restart HA.
+
+Then add the integration in one click:
+
+[![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=israel_school_days)
 
 ## Set up (one per child)
 
