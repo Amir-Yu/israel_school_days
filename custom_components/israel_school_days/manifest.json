@@ -7,9 +7,9 @@
   "codeowners": [],
   "config_flow": true,
   "dependencies": [],
-  "documentation": "https://github.com/Amir-Yu/israel_school_days",
+  "documentation": "https://github.com/Amir-Yu/israel-school-days",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/Amir-Yu/israel_school_days/issues",
+  "issue_tracker": "https://github.com/Amir-Yu/israel-school-days/issues",
   "requirements": [],
   "version": "0.1.0"
 }

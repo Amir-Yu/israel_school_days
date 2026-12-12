@@ -1,6 +1,6 @@
 # Israel School Days: Home Assistant integration
 
-[![Tests](https://github.com/Amir-Yu/israel_school_days/actions/workflows/test.yml/badge.svg)](https://github.com/Amir-Yu/israel_school_days/actions/workflows/test.yml)
+[![Tests](https://github.com/Amir-Yu/israel-school-days/actions/workflows/test.yml/badge.svg)](https://github.com/Amir-Yu/israel-school-days/actions/workflows/test.yml)
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz)
 
 Answers two questions every evening, per child:
@@ -14,11 +14,11 @@ Vacations come from the official Ministry of Education circulars, published as o
 
 ## Install
 
-[![Open your Home Assistant instance and open this repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Amir-Yu&repository=israel_school_days&category=integration)
+[![Open your Home Assistant instance and open this repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Amir-Yu&repository=israel-school-days&category=integration)
 
 Click the button (it asks for your HA address the first time), then *Download* in HACS and restart HA. HACS must already be installed.
 
-Manually: HACS → ⋮ → *Custom repositories* → `https://github.com/Amir-Yu/israel_school_days` (type *Integration*) → install → restart HA.
+Manually: HACS → ⋮ → *Custom repositories* → `https://github.com/Amir-Yu/israel-school-days` (type *Integration*) → install → restart HA.
 
 Then add the integration in one click:
 
